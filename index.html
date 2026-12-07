@@ -9,84 +9,98 @@
 </head>
 <body class="bg-base-200 min-h-screen flex flex-col justify-between">
 
-  <div class="navbar bg-base-100 shadow-md sticky top-0 z-50 px-1.5 sm:px-4 min-h-12">
+  <div class="navbar bg-base-100 shadow-md sticky top-0 z-50 px-3 sm:px-6 min-h-14">
     <div class="flex-1 min-w-0">
-      <a class="btn btn-ghost btn-xs sm:btn-md text-xs sm:text-base font-bold px-1.5 sm:px-3 whitespace-nowrap">くらはのprofile</a>
+      <a class="btn btn-ghost btn-sm sm:btn-md text-sm sm:text-lg font-bold px-2 whitespace-nowrap">くらはのprofile</a>
     </div>
-    <div class="flex-none flex items-center gap-0.5 sm:gap-2">
-      <ul class="menu menu-horizontal px-0 text-[10px] sm:text-sm flex-nowrap">
-        <li><a href="#comment" class="px-1.5 sm:px-3 py-1">ひとこと</a></li>
-        <li><a href="#likes" class="px-1.5 sm:px-3 py-1">好きなもの</a></li>
-        <li><a href="#learning" class="px-1.5 sm:px-3 py-1">学び</a></li>
-        <li><a href="#works" class="px-1.5 sm:px-3 py-1">作ったもの</a></li>
+    <div class="flex-none flex items-center gap-2">
+      <ul class="menu menu-horizontal px-0 text-xs sm:text-sm flex-nowrap">
+        <li><a href="#comment" class="px-2 py-1">ひとこと</a></li>
+        <li><a href="#likes" class="px-2 py-1">好きなもの</a></li>
+        <li><a href="#learning" class="px-2 py-1">学び</a></li>
+        <li><a href="#works" class="px-2 py-1">作ったもの</a></li>
       </ul>
-      <button id="theme-toggle" class="btn btn-xs sm:btn-sm btn-outline px-1.5 sm:px-3 text-[10px] sm:text-xs whitespace-nowrap">☀️ ライト</button>
+      <button id="theme-toggle" class="btn btn-sm btn-outline px-3 text-xs whitespace-nowrap">☀️ ライト</button>
     </div>
   </div>
 
-  <main class="container mx-auto max-w-3xl px-3 sm:px-4 py-6 sm:py-8 space-y-7 sm:space-y-10">
+  <main class="container mx-auto max-w-3xl px-4 py-8 space-y-6">
 
-    <div class="text-center space-y-2 sm:space-y-3">
-      <div class="avatar placeholder">
-        <div class="bg-primary text-primary-content rounded-full w-20 h-20 sm:w-24 sm:h-24 flex items-center justify-center ring ring-primary ring-offset-base-100 ring-offset-2">
-          <span class="text-2xl sm:text-3xl font-bold leading-none">H</span>
+    <div class="hero bg-base-100 rounded-3xl shadow-lg border border-base-300 py-8 px-6">
+      <div class="hero-content text-center flex-col gap-4">
+        <div class="avatar placeholder">
+          <div class="bg-primary text-primary-content rounded-full w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center ring ring-primary ring-offset-base-100 ring-offset-4 shadow-md">
+            <span class="text-3xl sm:text-4xl font-bold leading-none">H</span>
+          </div>
+        </div>
+        <div class="space-y-2">
+          <h1 class="text-3xl sm:text-4xl font-bold">くらは</h1>
+          <p class="text-sm sm:text-base text-base-content/80 font-medium max-w-md mx-auto">ゲームと謎解きが好き！私のプロフィールと日々の活動をご紹介します。</p>
         </div>
       </div>
-      <h1 class="text-2xl sm:text-3xl font-bold">くらは</h1>
     </div>
 
-    <section id="comment" class="space-y-2 scroll-mt-14">
-      <h2 class="text-base sm:text-lg font-bold border-l-4 border-primary pl-2.5 sm:pl-3">ひとこと</h2>
-      <div class="alert alert-success shadow-sm p-3 sm:p-4 text-xs sm:text-base">
-        <span class="text-lg sm:text-xl">💭</span>
-        <span>家に帰って気づいたら寝てる</span>
+    <section id="comment" class="bg-base-100 rounded-3xl shadow-md border-2 border-emerald-500 dark:border-emerald-400 p-5 sm:p-6 space-y-3 scroll-mt-20">
+      <h2 class="text-lg sm:text-xl font-bold border-l-4 border-emerald-500 pl-3 text-emerald-600 dark:text-emerald-400">ひとこと</h2>
+      <div class="alert alert-success text-success-content shadow-sm p-4 text-sm sm:text-base rounded-2xl">
+        <span class="text-xl sm:text-2xl">💭</span>
+        <span class="font-medium">家に帰って気づいたら寝てる</span>
       </div>
     </section>
 
-    <section id="likes" class="space-y-2.5 sm:space-y-3 scroll-mt-14">
-      <h2 class="text-base sm:text-lg font-bold border-l-4 border-primary pl-2.5 sm:pl-3">好きなもの</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4">
-        <div class="card bg-base-100 shadow-md border border-base-300">
-          <div class="card-body p-4 sm:p-5">
-            <h3 class="card-title text-sm sm:text-base text-primary">🎮 ゲーム</h3>
-            <p class="text-xs sm:text-sm">ジャンル問わずプレイ。休日に没頭するのが至福の時間です。</p>
+    <section id="likes" class="bg-base-100 rounded-3xl shadow-md border-2 border-blue-500 dark:border-blue-400 p-5 sm:p-6 space-y-4 scroll-mt-20">
+      <h2 class="text-lg sm:text-xl font-bold border-l-4 border-blue-500 pl-3 text-blue-600 dark:text-blue-400">好きなもの</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="card bg-blue-50/50 dark:bg-base-200 shadow-sm border-2 border-blue-300 dark:border-blue-700 rounded-2xl">
+          <div class="card-body p-5">
+            <h3 class="card-title text-base text-blue-600 dark:text-blue-400 flex items-center justify-between">
+              <span>🎮 ゲーム</span>
+              <span class="badge badge-primary badge-outline badge-sm">ホビー</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-base-content/80">ジャンル問わずプレイ。休日に没頭するのが至福の時間です。</p>
           </div>
         </div>
-        <div class="card bg-base-100 shadow-xl border border-base-300">
-          <div class="card-body p-4 sm:p-5">
-            <h3 class="card-title text-sm sm:text-base text-secondary">🧩 謎解き</h3>
-            <p class="text-xs sm:text-sm">脱出ゲームや公演型イベントに参加。解けた瞬間の快感が最高です。</p>
+        <div class="card bg-purple-50/50 dark:bg-base-200 shadow-sm border-2 border-purple-300 dark:border-purple-700 rounded-2xl">
+          <div class="card-body p-5">
+            <h3 class="card-title text-base text-purple-600 dark:text-purple-400 flex items-center justify-between">
+              <span>🧩 謎解き</span>
+              <span class="badge badge-secondary badge-outline badge-sm">イベント</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-base-content/80">脱出ゲームや公演型イベントに参加。解けた瞬間の快感が最高です。</p>
           </div>
         </div>
-        <div class="card bg-base-100 shadow-xl border border-base-300">
-          <div class="card-body p-4 sm:p-5">
-            <h3 class="card-title text-sm sm:text-base text-accent">🍶 お酒</h3>
-            <p class="text-xs sm:text-sm">美味しい料理に合わせて嗜みます。会話も弾む大切な趣味です。</p>
+        <div class="card bg-amber-50/50 dark:bg-base-200 shadow-sm border-2 border-amber-300 dark:border-amber-700 rounded-2xl">
+          <div class="card-body p-5">
+            <h3 class="card-title text-base text-amber-600 dark:text-amber-400 flex items-center justify-between">
+              <span>🍶 お酒</span>
+              <span class="badge badge-warning badge-outline badge-sm">グルメ</span>
+            </h3>
+            <p class="text-xs sm:text-sm text-base-content/80">美味しい料理に合わせて嗜みます。会話も弾む大切な趣味です。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="learning" class="space-y-2 scroll-mt-14">
-      <h2 class="text-base sm:text-lg font-bold border-l-4 border-primary pl-2.5 sm:pl-3">最近学んでいること</h2>
-      <div class="card bg-base-100 shadow-md border border-base-300">
-        <div class="card-body flex-row items-center gap-3 sm:gap-4 p-4 sm:p-5">
-          <div class="text-2xl sm:text-3xl shrink-0">💡</div>
+    <section id="learning" class="bg-base-100 rounded-3xl shadow-md border-2 border-purple-500 dark:border-purple-400 p-5 sm:p-6 space-y-3 scroll-mt-20">
+      <h2 class="text-lg sm:text-xl font-bold border-l-4 border-purple-500 pl-3 text-purple-600 dark:text-purple-400">最近学んでいること</h2>
+      <div class="card bg-purple-50/50 dark:bg-base-200 shadow-sm border-2 border-purple-300 dark:border-purple-700 rounded-2xl">
+        <div class="card-body flex-row items-center gap-4 p-5">
+          <div class="text-3xl shrink-0">💡</div>
           <div>
-            <span class="badge badge-outline badge-secondary text-[10px] sm:text-xs mb-1">最近の発見</span>
+            <span class="badge badge-secondary text-secondary-content text-xs mb-1 font-semibold">最近の発見</span>
             <p class="font-semibold text-sm sm:text-base">笑うと酔いが回りやすくなること</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="works" class="space-y-2 scroll-mt-14">
-      <h2 class="text-base sm:text-lg font-bold border-l-4 border-primary pl-2.5 sm:pl-3">この授業で作ったもの</h2>
-      <div class="card bg-base-100 shadow-md border border-base-300">
-        <div class="card-body p-4 sm:p-5">
+    <section id="works" class="bg-base-100 rounded-3xl shadow-md border-2 border-amber-500 dark:border-amber-400 p-5 sm:p-6 space-y-3 scroll-mt-20">
+      <h2 class="text-lg sm:text-xl font-bold border-l-4 border-amber-500 pl-3 text-amber-600 dark:text-amber-400">この授業で作ったもの</h2>
+      <div class="card bg-amber-50/50 dark:bg-base-200 shadow-sm border-2 border-amber-300 dark:border-amber-700 rounded-2xl">
+        <div class="card-body p-5">
           <div class="flex items-center justify-between gap-2">
-            <h3 class="font-bold text-sm sm:text-base">daisyUI の自己紹介カード</h3>
-            <span class="badge badge-primary badge-xs sm:badge-md shrink-0">第5回</span>
+            <h3 class="font-bold text-base">daisyUI の自己紹介カード</h3>
+            <span class="badge badge-primary badge-md shrink-0">第5回</span>
           </div>
           <p class="text-xs sm:text-sm text-base-content/70 mt-1">Tailwind CSS と daisyUI を組み合わせて作成した単体コンポーネントです。</p>
         </div>
@@ -95,11 +109,12 @@
 
   </main>
 
-  <footer class="footer footer-center p-3 sm:p-4 bg-base-100 text-base-content border-t border-base-300 text-xs sm:text-sm">
+  <footer class="footer footer-center p-4 bg-base-100 text-base-content border-t border-base-300 text-sm">
     <aside>
       <p>© くらは 2026</p>
     </aside>
   </footer>
+
   <script>
     const htmlElement = document.documentElement;
     const themeToggleBtn = document.getElementById("theme-toggle");
