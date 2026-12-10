@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>くらはのprofile</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind の dark: を daisyUI のテーマ切替（data-theme="dark"）に連動させる
+    tailwind.config = { darkMode: ["selector", '[data-theme="dark"]'] };
+  </script>
   <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
 </head>
 <body class="bg-base-200 min-h-screen flex flex-col justify-between">
@@ -51,7 +55,7 @@
     <section id="likes" class="bg-base-100 rounded-3xl shadow-md border-2 border-blue-500 dark:border-blue-400 p-5 sm:p-6 space-y-4 scroll-mt-20">
       <h2 class="text-lg sm:text-xl font-bold border-l-4 border-blue-500 pl-3 text-blue-600 dark:text-blue-400">好きなもの</h2>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div class="card bg-blue-50/50 dark:bg-base-200 shadow-sm border-2 border-blue-300 dark:border-blue-700 rounded-2xl">
+        <div class="card bg-blue-50/50 dark:bg-blue-950/60 shadow-sm border-2 border-blue-300 dark:border-blue-700 rounded-2xl">
           <div class="card-body p-5">
             <h3 class="card-title text-base text-blue-600 dark:text-blue-400 flex items-center justify-between">
               <span>🎮 ゲーム</span>
@@ -60,16 +64,16 @@
             <p class="text-xs sm:text-sm text-base-content/80">ジャンル問わずプレイ。休日に没頭するのが至福の時間です。</p>
           </div>
         </div>
-        <div class="card bg-purple-50/50 dark:bg-base-200 shadow-sm border-2 border-purple-300 dark:border-purple-700 rounded-2xl">
+        <div class="card bg-purple-50/50 dark:bg-purple-950/60 shadow-sm border-2 border-purple-300 dark:border-purple-700 rounded-2xl">
           <div class="card-body p-5">
             <h3 class="card-title text-base text-purple-600 dark:text-purple-400 flex items-center justify-between">
               <span>🧩 謎解き</span>
               <span class="badge badge-secondary badge-outline badge-sm">イベント</span>
             </h3>
-            <p class="text-xs sm:text-sm text-base-content/80">脱出ゲームや公演型イベントに参加。解けた瞬間の快感が最高です。</p>
+            <p class="text-xs sm:text-sm text-base-content/80">謎解きゲームやイベントに参加。解けた瞬間の快感が最高です。</p>
           </div>
         </div>
-        <div class="card bg-amber-50/50 dark:bg-base-200 shadow-sm border-2 border-amber-300 dark:border-amber-700 rounded-2xl">
+        <div class="card bg-amber-50/50 dark:bg-amber-950/60 shadow-sm border-2 border-amber-300 dark:border-amber-700 rounded-2xl">
           <div class="card-body p-5">
             <h3 class="card-title text-base text-amber-600 dark:text-amber-400 flex items-center justify-between">
               <span>🍶 お酒</span>
@@ -83,7 +87,7 @@
 
     <section id="learning" class="bg-base-100 rounded-3xl shadow-md border-2 border-purple-500 dark:border-purple-400 p-5 sm:p-6 space-y-3 scroll-mt-20">
       <h2 class="text-lg sm:text-xl font-bold border-l-4 border-purple-500 pl-3 text-purple-600 dark:text-purple-400">最近学んでいること</h2>
-      <div class="card bg-purple-50/50 dark:bg-base-200 shadow-sm border-2 border-purple-300 dark:border-purple-700 rounded-2xl">
+      <div class="card bg-purple-50/50 dark:bg-purple-950/60 shadow-sm border-2 border-purple-300 dark:border-purple-700 rounded-2xl">
         <div class="card-body flex-row items-center gap-4 p-5">
           <div class="text-3xl shrink-0">💡</div>
           <div>
@@ -96,7 +100,7 @@
 
     <section id="works" class="bg-base-100 rounded-3xl shadow-md border-2 border-amber-500 dark:border-amber-400 p-5 sm:p-6 space-y-3 scroll-mt-20">
       <h2 class="text-lg sm:text-xl font-bold border-l-4 border-amber-500 pl-3 text-amber-600 dark:text-amber-400">この授業で作ったもの</h2>
-      <div class="card bg-amber-50/50 dark:bg-base-200 shadow-sm border-2 border-amber-300 dark:border-amber-700 rounded-2xl">
+      <div class="card bg-amber-50/50 dark:bg-amber-950/60 shadow-sm border-2 border-amber-300 dark:border-amber-700 rounded-2xl">
         <div class="card-body p-5">
           <div class="flex items-center justify-between gap-2">
             <h3 class="font-bold text-base">daisyUI の自己紹介カード</h3>
